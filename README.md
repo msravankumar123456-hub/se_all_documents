@@ -25,13 +25,13 @@ This public repository contains the complete Software Engineering Project-Based 
 | Folder | Description |
 |---|---|
 | `docs/` | **PBL Project Documentation (Report)** — SRS / project report PDF |
-| `presentation/` | **Project Presentation** — 16 slides covering all six SDLC phases. Open `Clothing_Management_System.pdf` to view it directly in GitHub, or download `Clothing_Management_System.pptx` to edit it in PowerPoint |
+| `presentation/` | **Project Presentation** — 16 slides covering all six SDLC phases. Open **`Clothing_Management_System.pdf`** to view it directly in GitHub, or download **`Clothing_Management_System.pptx`** to edit it in PowerPoint |
 | `src-snippets/` | **Source Code Snippets** — key frontend files and all database migrations |
 | `api-documentation/` | **APIs developed or used** — Supabase Auth, REST tables, RPC functions, payment flow |
 
 ### Viewing the presentation
 
-Open `presentation/Clothing_Management_System.pdf` to see all 16 slides with pictures directly in GitHub — no download needed. Download `presentation/Clothing_Management_System.pptx` only if you need to edit the slides in PowerPoint.
+Open **`presentation/Clothing_Management_System.pdf`** to see all 16 slides with pictures directly in GitHub — no download needed. Download **`presentation/Clothing_Management_System.pptx`** only if you need to edit the slides in PowerPoint.
 
 ---
 
