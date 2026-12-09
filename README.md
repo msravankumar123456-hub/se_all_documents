@@ -16,6 +16,8 @@ This public repository contains the complete Software Engineering Project-Based 
 | 2025DCSBT10695 | M Sravan Kumar |
 | 2025DCSBT10696 | M Rohitha Reddy |
 
+**Live Project (Deployed on Render):** https://cloth-managment.onrender.com
+
 ---
 
 ## Repository Contents
