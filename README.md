@@ -28,6 +28,19 @@ This public repository contains the complete Software Engineering Project-Based 
 | `presentation/` | **Project Presentation** — 16 slides covering all six SDLC phases. Open `Clothing_Management_System.pdf` to view it directly in GitHub, or download `Clothing_Management_System.pptx` to edit it in PowerPoint |
 | `src-snippets/` | **Source Code Snippets** — key frontend files and all database migrations |
 | `api-documentation/` | **APIs developed or used** — Supabase Auth, REST tables, RPC functions, payment flow |
+| `screenshots/` | **Full-resolution presentation images** — viewable directly in GitHub without downloading |
+
+---
+
+## Visuals
+
+Full-resolution images from the project presentation are available in [`screenshots/`](screenshots/). Click any image to open it in full size:
+
+![Project screenshot 1](screenshots/image19.png)
+
+![Project screenshot 2](screenshots/image8.png)
+
+![Project screenshot 3](screenshots/image10.png)
 
 ---
 
